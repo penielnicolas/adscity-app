@@ -1,0 +1,51 @@
+@import '../fonts';
+@import '../mixins';
+@import '../variables';
+
+.home {
+    min-height: 100vh;
+    background: linear-gradient(135deg, $two 0%, $four 100%);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    font-family: $font-family-primary;
+
+    // Effet de particules en arrière-plan
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background-image:
+            radial-gradient(circle at 25% 25%, rgba($white, 0.1) 2px, transparent 2px),
+            radial-gradient(circle at 75% 75%, rgba($white, 0.1) 2px, transparent 2px);
+        background-size: 50px 50px;
+        animation: float 20s ease-in-out infinite;
+        pointer-events: none;
+    }
+
+    &__content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 2rem;
+    }
+
+    .logo {
+        font-size: 4rem;
+        font-weight: 800;
+        color: #ff7a00;
+        margin-bottom: 0.5rem;
+    }
+
+    &__tagline {
+        font-family: $font-family-primary;
+        font-size: $font-size-xl;
+        font-weight: $font-weight-regular;
+        color: $white;
+        margin-bottom: 2rem;
+    }
+}

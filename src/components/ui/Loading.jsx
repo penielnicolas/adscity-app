@@ -1,0 +1,18 @@
+import '../../styles/components/ui/Loading.scss';
+
+export default function Loading() {
+    return (
+        <div className="loading">
+            <div className="loading-container">
+                <img src={require('../../assets/icons/logo-letter-bg.png')} alt="AdsCity" className="loading-logo" />
+                <div className="loading-header">
+                    <img src={require('../../assets/icons/blue-no-bg.png')} alt="AdsCity" className="loading-text" />
+                </div>
+                <span className="loading-span">
+                    Publiez, Vendez, Echangez
+                </span>
+                <div className="loading-spinner"></div>
+            </div>
+        </div>
+    );
+};
